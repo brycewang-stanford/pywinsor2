@@ -1,3 +1,5 @@
+> **This package is no longer maintained.** Winsorizing and trimming now live in StatsPAI as `sp.winsor`. Install with `pip install statspai`, then `import statspai as sp`. The PyPI release stays up so existing environments keep working. See [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) and its [documentation](https://brycewang-stanford.github.io/StatsPAI/).
+
 ## 📦 Package Status & Recommendations
 
 This **pywinsor2** package continues to be **actively maintained** as a standalone implementation of Stata's `winsor2` command. You can confidently use it for your projects.
